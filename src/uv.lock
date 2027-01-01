@@ -889,7 +889,7 @@ standard = [
 
 [[package]]
 name = "fastapi-cloud-cli"
-version = "0.26.0"
+version = "0.29.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "agent-detector" },
@@ -903,9 +903,9 @@ dependencies = [
     { name = "typer" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c0/8a/2857421c2218426e9f7635f9796e4e4bb41116b4b96d2fdf0cf8ed9ab5ae/fastapi_cloud_cli-0.26.0.tar.gz", hash = "sha256:5fd64c26228c8ead803461e8b58ae64ffd586e960d97ab1fc848efac2d9539be", size = 126180, upload-time = "2026-09-10T16:52:14.522Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/d7/b57c603f1b7394c57c24888bd0456573c5a99477011beea5e568664931a9/fastapi_cloud_cli-0.29.3.tar.gz", hash = "sha256:a956f171596aec080c40e89def822f11e066006fcf3ca72897c00654369f3df2", size = 137245, upload-time = "2026-12-17T13:37:05.647Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/30/96/0e527b3aa93c0ade8b4edc959eb064df49f816469d4781312374b4ce1bab/fastapi_cloud_cli-0.26.0-py3-none-any.whl", hash = "sha256:94029f92f3dc4289b376e1213f0d6cc7c30d4f32de7e47b5effc6dc754ab9ce9", size = 108653, upload-time = "2026-09-10T16:52:13.493Z" },
+    { url = "https://files.pythonhosted.org/packages/db/87/9850057d79ffd53de9fd64b7af43b6b9e7a305e88f2bc299f8ddb68ad54c/fastapi_cloud_cli-0.29.3-py3-none-any.whl", hash = "sha256:0e0f431db0a78a92412f821616eb84324cc1da06b1510292327523e8fe4a7c79", size = 118850, upload-time = "2026-12-17T13:37:03.651Z" },
 ]
 
 [[package]]
