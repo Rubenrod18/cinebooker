@@ -2389,17 +2389,18 @@ wheels = [
 
 [[package]]
 name = "typer"
-version = "0.27.3"
+version = "0.30.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
     { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "pydantic" },
     { name = "rich" },
     { name = "shellingham" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/03/51/d33db42cc72ffd8c30777547b42d01f0cbf9d95a770457698d0174b3ed71/typer-0.27.3.tar.gz", hash = "sha256:d0396f770a560ab1b0a8504e13b5f254b728cedb05c61cf0359e944e50ce8901", size = 205303, upload-time = "2026-10-06T17:24:16.61Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a7/94/0e9517ecedb99adc937b0515ee254aecc60015166a7067d47c65c3da9f51/typer-0.30.3.tar.gz", hash = "sha256:fff2bdd2c6e32764c61227ce9c3a631a94af0d049e8a4f01fef528ab5314b9b4", size = 214852, upload-time = "2026-12-28T18:27:25.384Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/ea/2e31b67051e91a133189e9c000c222502ddc6969856416de0d095de4c0b0/typer-0.27.3-py3-none-any.whl", hash = "sha256:e50022f28b82a86313e54501317a1db64bf8f8d036ff8cfe5ca7e47675454aff", size = 123312, upload-time = "2026-10-06T17:24:15.054Z" },
+    { url = "https://files.pythonhosted.org/packages/db/cf/e122639bfa87cbd387039601dce7a14d1a72ca9cf1f66f9eeacd34dcb5c4/typer-0.30.3-py3-none-any.whl", hash = "sha256:f2d15aae126778b54fdd28ad795618b9c7d62df6b81ced20125ed9c77703e2cd", size = 124822, upload-time = "2026-12-28T18:27:24.2Z" },
 ]
 
 [[package]]
